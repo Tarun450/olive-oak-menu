@@ -1,0 +1,156 @@
+{
+  "restaurant": {
+    "name": "OLIVE & OAK",
+    "tagline": "Seasonal Kitchen & Natural Wine",
+    "location": "128 Merchant Street, Downtown",
+    "hours": "Tue–Sat 17:00–22:00 • Sun 12:00–20:00 • Mon Closed",
+    "phone": "+1 (555) 247-3891",
+    "email": "hello@oliveandoak.example"
+  },
+  "categories": [
+    "All",
+    "Starters",
+    "Main Course",
+    "Pizza",
+    "Burgers",
+    "Desserts",
+    "Beverages"
+  ],
+  "menuItems": [
+    {
+      "id": "burrata",
+      "name": "Burrata & Stone Fruit",
+      "description": "Creamy burrata, grilled peaches, prosciutto crudo, basil oil, aged balsamic, grilled sourdough",
+      "price": "$18",
+      "category": "Starters",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=800&q=80",
+      "imageAlt": "Burrata cheese with grilled peaches and prosciutto on toasted bread"
+    },
+    {
+      "id": "octopus",
+      "name": "Charred Octopus",
+      "description": "Spanish octopus, white bean purée, chorizo crumb, smoked paprika, lemon herb oil",
+      "price": "$22",
+      "category": "Starters",
+      "image": "https://images.unsplash.com/photo-1599084993091-1cb5c0724cc6?w=800&q=80",
+      "imageAlt": "Grilled octopus tentacles with white bean puree and chorizo"
+    },
+    {
+      "id": "tartare",
+      "name": "Beef Tartare",
+      "description": "Hand-cut grass-fed beef, quail egg yolk, capers, shallots, dijonnaise, house potato chips",
+      "price": "$20",
+      "category": "Starters",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80",
+      "imageAlt": "Beef tartare with quail egg and potato chips"
+    },
+    {
+      "id": "branzino",
+      "name": "Whole Roasted Branzino",
+      "description": "Mediterranean sea bass, fennel, olive tapenade, cherry tomatoes, preserved lemon, herb salad",
+      "price": "$38",
+      "category": "Main Course",
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&q=80",
+      "imageAlt": "Whole roasted branzino with fennel and olives"
+    },
+    {
+      "id": "ribeye",
+      "name": "Dry-Aged Ribeye",
+      "description": "28-day dry-aged 14oz ribeye, bone marrow butter, roasted garlic, watercress, hand-cut frites",
+      "price": "$52",
+      "category": "Main Course",
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&q=80",
+      "imageAlt": "Dry-aged ribeye steak with bone marrow butter and frites"
+    },
+    {
+      "id": "mushroom-risotto",
+      "name": "Wild Mushroom Risotto",
+      "description": "Carnaroli rice, foraged mushrooms, parmesan cream, truffle oil, chives, aged parmesan",
+      "price": "$28",
+      "category": "Main Course",
+      "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800&q=80",
+      "imageAlt": "Creamy mushroom risotto with truffle oil and parmesan"
+    },
+    {
+      "id": "lamb-rack",
+      "name": "Herb-Crusted Lamb Rack",
+      "description": "New Zealand lamb, pistachio-herb crust, eggplant purée, pomegranate jus, mint gremolata",
+      "price": "$44",
+      "category": "Main Course",
+      "image": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=80",
+      "imageAlt": "Herb-crusted lamb rack with eggplant puree and pomegranate"
+    },
+    {
+      "id": "margherita",
+      "name": "Margherita DOP",
+      "description": "San Marzano tomatoes, bufala mozzarella, fresh basil, extra virgin olive oil",
+      "price": "$19",
+      "category": "Pizza",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
+      "imageAlt": "Classic margherita pizza with bufala mozzarella and basil"
+    },
+    {
+      "id": "truffle-pizza",
+      "name": "Black Truffle & Mushroom",
+      "description": "Fior di latte, wild mushrooms, black truffle paste, taleggio, thyme, truffle honey",
+      "price": "$26",
+      "category": "Pizza",
+      "image": "https://images.unsplash.com/photo-1565299624946-b23f4009df51?w=800&q=80",
+      "imageAlt": "Truffle mushroom pizza with taleggio and truffle honey"
+    },
+    {
+      "id": "classic-burger",
+      "name": "The Olive Burger",
+      "description": "Dry-aged beef blend, aged cheddar, caramelized onions, house sauce, lettuce, brioche, frites",
+      "price": "$22",
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80",
+      "imageAlt": "Gourmet burger with aged cheddar and caramelized onions"
+    },
+    {
+      "id": "lamb-burger",
+      "name": "Lamb & Feta Burger",
+      "description": "Ground lamb, feta, tzatziki, pickled cucumber, arugula, za'atar fries",
+      "price": "$24",
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=800&q=80",
+      "imageAlt": "Lamb burger with feta, tzatziki, and pickled cucumber"
+    },
+    {
+      "id": "tiramisu",
+      "name": "Classic Tiramisu",
+      "description": "Espresso-soaked savoiardi, mascarpone cream, cocoa, dark chocolate shavings",
+      "price": "$12",
+      "category": "Desserts",
+      "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&q=80",
+      "imageAlt": "Classic tiramisu with cocoa and chocolate shavings"
+    },
+    {
+      "id": "olive-oil-cake",
+      "name": "Olive Oil Cake",
+      "description": "Blood orange olive oil cake, whipped ricotta, honey, pistachio, rosemary",
+      "price": "$11",
+      "category": "Desserts",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&q=80",
+      "imageAlt": "Olive oil cake with whipped ricotta and pistachios"
+    },
+    {
+      "id": "natural-red",
+      "name": "House Natural Red",
+      "description": "Rotating selection, low-intervention, served slightly chilled — ask for today's pour",
+      "price": "$14 / $52",
+      "category": "Beverages",
+      "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80",
+      "imageAlt": "Natural red wine in a glass"
+    },
+    {
+      "id": "spritz",
+      "name": "Olive & Oak Spritz",
+      "description": "Aperol, prosecco, soda, orange, olive brine — our signature aperitivo",
+      "price": "$13",
+      "category": "Beverages",
+      "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800&q=80",
+      "imageAlt": "Aperol spritz with orange and olive garnish"
+    }
+  ]
+}
